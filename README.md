@@ -23,7 +23,6 @@ An AI agent that reads AWS logs, finds every error, explains the cause and sugge
 ## Cloud and automation
 
 - [Secure AWS hosting with Terraform and GitLab CI/CD](https://github.com/Magesh09/Building-Secure-Scalable-AWS-Infrastructure-via-Terraform-GitLab-CI-CD)
-- [Scheduled sales data pipeline with Apache Airflow](https://github.com/Magesh09/Automating-ETL-Processes-Integrating-Apache-Airflow-into-a-CI-CD-Pipeline)
 - [Serverless student progress alerts](https://github.com/Magesh09/Automated-Student-Progress-Notification-System)
 
 ## Results at work
