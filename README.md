@@ -1,10 +1,36 @@
-<img src="banner.svg" alt="Magesh Narayanaswamy, cloud engineer moving into AI engineering" width="100%">
+<img src="banner.svg" alt="Magesh Narayanaswamy. I build AI agents and apps on AWS" width="100%">
 
 I build AI agents and apps on AWS. Before AI, I spent six years in support, automation and cloud engineering, so I care about what happens after something goes live.
 
 **[LinkedIn](https://www.linkedin.com/in/magesh-n-5a7057235/)** · **[Email](mailto:mageshnarayanaswamy5@gmail.com)**
 
-## Featured
+## Impact at work
+
+| What I improved | Before | After |
+| :-- | :-- | :-- |
+| AWS workflow for a client | About 11.6 seconds | Under 2 seconds |
+| Driver audit, time per driver | 15 minutes | 2 to 5 minutes |
+| Driver audit, quality checks to review | 20 | 5 |
+| Meal break audit | Done by hand | About 92% less time |
+| Audit documents | Three recurring types of error | None of the three left |
+
+**Infosys, cloud engineering**
+
+- Designed a guided Claude Code workflow for planning, building, checking and review
+- Support and improve serverless AWS workloads with Python and Terraform
+
+**Amazon, support engineering**
+
+- Owned the code changes and testing for three international store launches
+- Moved two Lambda functions to Graviton (ARM64) using SAM and CloudFormation
+- Ran production changes every two weeks for two groups
+
+**Amazon, automation engineering**
+
+- Owned Python audit apps from first idea to launch, cutting manual effort by about 80% on one of them
+- Kept an OCR web app on AWS AI services running, fixed bugs and relaunched it
+
+## Featured projects
 
 **[AegisLog](https://github.com/Magesh09/aegislog-ai-engine)**
 
@@ -28,30 +54,17 @@ Claude Code, Markdown
 | [Text extraction and translation](https://github.com/Magesh09/Unveiling-the-Power-of-AWS-AI-Services-with-My-Python-Web-Application) | Reads text from images and translates text files | Textract, Translate, Flask |
 | [Booking chatbot](https://github.com/Magesh09/Chatbot-using-AWS-Lex-AI-Service) | Collects and confirms booking details in one chat | Amazon Lex |
 
-## Cloud and automation
+## Cloud, automation and data
 
 - [Secure AWS hosting with Terraform and GitLab CI/CD](https://github.com/Magesh09/Building-Secure-Scalable-AWS-Infrastructure-via-Terraform-GitLab-CI-CD)
 - [Scheduled sales data pipeline with Apache Airflow](https://github.com/Magesh09/Automating-ETL-Processes-Integrating-Apache-Airflow-into-a-CI-CD-Pipeline)
 - [Serverless student progress alerts](https://github.com/Magesh09/Automated-Student-Progress-Notification-System)
+- [Crypto trading simulator and price analysis with Django](https://github.com/Magesh09/Cryptocurrency-Price-Analysis-with-Artificial-Intelligence)
 
-## Results at work
+## Certifications
 
-**Cloud engineering, Infosys**
-
-- Cut a client's AWS workflow from about 11.6 seconds to under 2 seconds
-- Designed a guided Claude Code workflow for planning, building, checking and review
-
-**Support engineering, Amazon**
-
-- Owned the code changes and testing for three international store launches
-- Moved two Lambda functions to Graviton (ARM64) using SAM and CloudFormation
-
-**Automation engineering, Amazon**
-
-- Built a Python audit app that cut manual effort by about 80% and brought each audit down from 15 minutes to between 2 and 5 minutes
-- Cut the time for another audit by about 92% with a Redshift workflow
-- Built a document checking tool that removed three recurring types of error
-
-**Certified:** AWS Certified AI Practitioner, Infosys Certified Applied Generative AI Professional, Google AI Essentials
-
-**Studying:** AWS Certified Machine Learning Engineer, Associate
+- AWS Certified AI Practitioner
+- AWS Certified Cloud Practitioner (2022 to 2025)
+- Infosys Certified Applied Generative AI Professional
+- Google AI Essentials
+- Studying now: AWS Certified Machine Learning Engineer, Associate
