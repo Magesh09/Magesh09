@@ -1,20 +1,37 @@
-<h1 align="center">Hi 👋, I'm Magesh N</h1>
-<h3 align="center">Specialising in 𝗔𝗪𝗦 with a robust background in 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻, 𝗔𝗜, 𝗗𝗲𝘃𝗢𝗽𝘀, and 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁</h3>
+<img src="banner.svg" alt="Magesh Narayanaswamy, cloud engineer moving into AI engineering" width="100%">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=magesh09&label=Profile%20views&color=0e75b6&style=flat" alt="magesh09" /> </p>
+I build AI agents and apps on AWS. Before AI, I spent six years in support, automation and cloud engineering, so I care about what happens after something goes live.
 
-- 🌱 I’m currently working with technologies like **AWS**|**Artificial Intelligence**|**DevOps**|**Software Development**|**Cloud Automation**
+**[LinkedIn](https://www.linkedin.com/in/magesh-n-5a7057235/)** · **[Email](mailto:mageshnarayanaswamy5@gmail.com)**
 
-- 💬 Ask me about **AWS** & **Cloud Technologies**
+## Featured: AegisLog
 
-- 📫 How to reach me **mageshnarayanaswamy5@gmail.com**
+An AI agent that reads AWS logs, finds every error, explains the cause and suggests a fix. In its test run it found all three planted errors.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/magesh-n-5a7057235/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/magesh-n-5a7057235" height="30" width="40" /></a>
-</p>
+**[See how it works](https://github.com/Magesh09/aegislog-ai-engine)** · Python, Lambda, CloudWatch, Amazon Bedrock
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+## More AI projects
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=magesh09&show_icons=true&locale=en" alt="magesh09" /></p>
+| Project | What it solves | Built with |
+| :-- | :-- | :-- |
+| [Custom model training](https://github.com/Magesh09/Fine-Tuning-Custom-AI-Models-on-AWS-Bedrock) | Sets up everything needed to train a model on your own data | Bedrock, Terraform |
+| [Photo grouping by face](https://github.com/Magesh09/Photo-Grouping-Application-with-AWS-Rekognition-and-Flask) | Sorts a pile of photos into one folder per person | Rekognition, Flask |
+| [Hotel feedback analysis](https://github.com/Magesh09/Sentiment-Analysis-Web-Application-Using-AWS-Comprehend-AI-Service) | Shows how guests feel and lists the complaints to fix | Comprehend, Flask |
+| [Text extraction and translation](https://github.com/Magesh09/Unveiling-the-Power-of-AWS-AI-Services-with-My-Python-Web-Application) | Reads text from images and translates text files | Textract, Translate, Flask |
+| [Booking chatbot](https://github.com/Magesh09/Chatbot-using-AWS-Lex-AI-Service) | Collects and confirms booking details in one chat | Amazon Lex |
+
+## Cloud and automation
+
+- [Secure AWS hosting with Terraform and GitLab CI/CD](https://github.com/Magesh09/Building-Secure-Scalable-AWS-Infrastructure-via-Terraform-GitLab-CI-CD)
+- [Scheduled sales data pipeline with Apache Airflow](https://github.com/Magesh09/Automating-ETL-Processes-Integrating-Apache-Airflow-into-a-CI-CD-Pipeline)
+- [Serverless student progress alerts](https://github.com/Magesh09/Automated-Student-Progress-Notification-System)
+
+## Results at work
+
+- Cut a client's AWS workflow from about 11.6 seconds to under 2 seconds
+- Reduced audit processing time by about 92% with a Redshift workflow
+- Reduced manual audit effort by about 80% with Python automation
+
+**Certified:** AWS Certified AI Practitioner, Infosys Certified Applied Generative AI Professional, Google AI Essentials
+
+**Studying:** AWS Certified Machine Learning Engineer, Associate
