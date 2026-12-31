@@ -1,8 +1,8 @@
-<img src="banner.svg" alt="Magesh Narayanaswamy. I build AI agents and apps on AWS" width="100%">
+<a href="https://magesh09.github.io"><img src="banner.svg" alt="Magesh Narayanaswamy. I build AI agents and apps on AWS. Open my portfolio" width="100%"></a>
+
+**[Portfolio](https://magesh09.github.io)** · **[Resume](https://magesh09.github.io/Magesh_Narayanaswamy_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/magesh-n-5a7057235/)** · **[Gmail](mailto:mageshnarayanaswamy5@gmail.com)**
 
 I build AI agents and apps on AWS. Before AI, I spent six years in support, automation and cloud engineering, so I care about what happens after something goes live.
-
-**[LinkedIn](https://www.linkedin.com/in/magesh-n-5a7057235/)** · **[Email](mailto:mageshnarayanaswamy5@gmail.com)**
 
 ## Impact at work
 
