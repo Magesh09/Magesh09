@@ -4,11 +4,19 @@ I build AI agents and apps on AWS. Before AI, I spent six years in support, auto
 
 **[LinkedIn](https://www.linkedin.com/in/magesh-n-5a7057235/)** · **[Email](mailto:mageshnarayanaswamy5@gmail.com)**
 
-## Featured: AegisLog
+## Featured
+
+**[AegisLog](https://github.com/Magesh09/aegislog-ai-engine)**
 
 An AI agent that reads AWS logs, finds every error, explains the cause and suggests a fix. In its test run it found all three planted errors.
 
-**[See how it works](https://github.com/Magesh09/aegislog-ai-engine)** · Python, Lambda, CloudWatch, Amazon Bedrock
+Python, Lambda, CloudWatch, Amazon Bedrock
+
+**[Developer workflow for Claude Code](https://github.com/Magesh09/claude-code-developer-workflow)**
+
+Four commands that take a task from plan to review. The developer approves every change, and Claude is told never to commit or push. It is a general version of a workflow I designed at work.
+
+Claude Code, Markdown
 
 ## More AI projects
 
@@ -28,9 +36,21 @@ An AI agent that reads AWS logs, finds every error, explains the cause and sugge
 
 ## Results at work
 
+**Cloud engineering, Infosys**
+
 - Cut a client's AWS workflow from about 11.6 seconds to under 2 seconds
-- Reduced audit processing time by about 92% with a Redshift workflow
-- Reduced manual audit effort by about 80% with Python automation
+- Designed a guided Claude Code workflow for planning, building, checking and review
+
+**Support engineering, Amazon**
+
+- Owned the code changes and testing for three international store launches
+- Moved two Lambda functions to Graviton (ARM64) using SAM and CloudFormation
+
+**Automation engineering, Amazon**
+
+- Built a Python audit app that cut manual effort by about 80% and brought each audit down from 15 minutes to between 2 and 5 minutes
+- Cut the time for another audit by about 92% with a Redshift workflow
+- Built a document checking tool that removed three recurring types of error
 
 **Certified:** AWS Certified AI Practitioner, Infosys Certified Applied Generative AI Professional, Google AI Essentials
 
